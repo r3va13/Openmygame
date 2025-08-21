@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40dcf8bb4c4ff354988c2bb1b30fd867, type: 3}
+  m_Name: ImagesConfig
+  m_EditorClassIdentifier: 
+  Data:
+  - {fileID: 11400000, guid: beb9404327e41af48868a29588ca0518, type: 2}
+  - {fileID: 11400000, guid: a4d6a31674e86b04fbc59579a3a0783a, type: 2}
+  - {fileID: 11400000, guid: 8a7db21e8e0d3e94497dea147863f0ee, type: 2}
+  - {fileID: 11400000, guid: faa2fcd6e516f6d48a924188e776249a, type: 2}

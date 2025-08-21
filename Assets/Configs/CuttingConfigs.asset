@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e711837328192a549aee0ef03f28fec2, type: 3}
+  m_Name: CuttingConfigs
+  m_EditorClassIdentifier: 
+  Data:
+  - {fileID: 11400000, guid: 3771d76c6afc6eb4196d8e56dbb088e3, type: 2}
+  - {fileID: 11400000, guid: ceaa6c2ea58e2354a90b50f5cf29970d, type: 2}
+  - {fileID: 11400000, guid: 36abef5f4986b6849ad0cd21041c426b, type: 2}
+  - {fileID: 11400000, guid: 2a1ed62b1d5f71547bc0632b9c9a9e4e, type: 2}
+  - {fileID: 11400000, guid: d4e3e5b379e4f1d4d854c7e8b8246929, type: 2}
+  - {fileID: 11400000, guid: 1b114a82a8f520648a1316accc647b39, type: 2}
